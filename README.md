@@ -6,8 +6,6 @@ I'm an **ML Engineer** with a passion for Machine Learning, Competitive Programm
 
 💻 **Tech Stack** — Python | Linux | Go | NumPy | Pandas | Matplotlib | SQL | Git | Machine Learning |
 
-🚀 **Currently Exploring** — Machine Learning, AI Agents, Go, DSA, and Open Source.
-
 📫 **Mail** — [parvezrahil13@gmail.com](mailto:parvezrahil13@gmail.com)
 
 🌐 **LinkedIn** — [Parvez Rahil](https://www.linkedin.com/in/parvez-rahil-955706443/)
