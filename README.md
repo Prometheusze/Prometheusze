@@ -4,7 +4,7 @@
 
 I'm an **ML Engineer** with a passion for Machine Learning, Competitive Programming, and Open Source. I love learning by building and exploring how technology works.
 
-💻 **Tech Stack** — Python | Linux | Go | NumPy | Pandas | Matplotlib | SQL | Git | Machine Learning |
+💻 **Tech Stack** — Python | Linux | Go | NumPy | Pandas | Matplotlib | Jupyter | Git | Machine Learning |
 
 📫 **Mail** — [parvezrahil13@gmail.com](mailto:parvezrahil13@gmail.com)
 
