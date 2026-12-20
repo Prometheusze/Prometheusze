@@ -8,9 +8,9 @@ I'm an **ML Engineer** with a passion for Machine Learning, Competitive Programm
 
 🚀 **Currently Exploring** — Machine Learning, AI Agents, Go, DSA, and Open Source.
 
-📫 **Contact** — [parvezrahil13@gmail.com](mailto:parvezrahil13@gmail.com)
+📫 **Mail** — [parvezrahil13@gmail.com](mailto:parvezrahil13@gmail.com)
 
-🌐 **Connect** — [LinkedIn](https://www.linkedin.com/in/parvez-rahil-955706443/)
+🌐 **LinkedIn** — ![Parvez Rahil](https://www.linkedin.com/in/parvez-rahil-955706443/)
 
 🎯 **Current Goals** — Build impactful projects, contribute to open source, participate in research, and become a better engineer every day.
 
