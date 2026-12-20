@@ -10,7 +10,7 @@ I'm an **ML Engineer** with a passion for Machine Learning, Competitive Programm
 
 📫 **Mail** — [parvezrahil13@gmail.com](mailto:parvezrahil13@gmail.com)
 
-🌐 **LinkedIn** — ![Parvez Rahil](https://www.linkedin.com/in/parvez-rahil-955706443/)
+🌐 **LinkedIn** — [Parvez Rahil](https://www.linkedin.com/in/parvez-rahil-955706443/)
 
 🎯 **Current Goals** — Build impactful projects, contribute to open source, participate in research, and become a better engineer every day.
 
