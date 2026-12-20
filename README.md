@@ -1,4 +1,6 @@
-<img src="image.png" alt="Descriptive alt text" width="100"> # "A bug is never just a mistake. It represents something bigger. An error of thinking that makes you who you are."
+<img src="image.png" alt="Descriptive alt text" width="100"> 
+
+# "A bug is never just a mistake. It represents something bigger. An error of thinking that makes you who you are."
 
 ## I'm Parvez Rahil!
 
